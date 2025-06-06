@@ -1,0 +1,5 @@
+* Retronomicon (The main namespaces)
+   * lib (the libraries)
+      * asset (anything related to loading asset from storage to memory)
+      * graphic (anything related to rendering the screen)
+         *renderable (anything that can be rendered to screen)
