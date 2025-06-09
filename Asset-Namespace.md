@@ -28,3 +28,12 @@ Key Features:
 - **Texture-Oriented Design:** RawImage skips the intermediate SDL_Surface step and creates SDL_Texture objects directly. This ensures better performance and compatibility with SDL’s hardware-accelerated rendering pipeline.
 - **Renderer-Aware:** Since SDL_Texture requires an SDL renderer context, RawImage depends on an existing SDL_Renderer during construction or loading. This makes it tightly integrated with the engine’s graphics pipeline.
 - **Integration with Sprites and UI:** Other components, such as sprite classes or UI elements, use RawImage to retrieve preloaded textures instead of handling image loading themselves. This ensures consistency and centralized control over image resources.
+
+## 2.3 Font
+
+The Font class in the retronomicon::lib::asset namespace is designed to simplify text rendering in SDL-based games. It handles both the loading of TrueType font files and the rendering of text strings into GPU-ready SDL_Texture objects for efficient display. 
+
+Key Features:
+- **Font Loading:** Loads a TrueType font (TTF) file into memory using SDL_ttf and stores it as a reusable font object.
+- **Text Rendering:** Provides functionality to render strings as SDL_Texture objects. This allows for easy integration with the engine’s rendering pipeline, enabling on-screen text such as UI labels, scores, messages, and menus.
+- **Flexible Styling (Planned):** While basic rendering is supported, future versions may include styling options like color, alignment, wrapping, and font effects.
