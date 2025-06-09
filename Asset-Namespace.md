@@ -1,0 +1,21 @@
+# 1. Description 
+
+The retronomicon::lib::asset namespace provides a unified interface for loading and managing game assets in memory. It currently supports PNG image loading via the RawImage class and TrueType font loading via the Font class, making it easy to integrate visual and textual resources into SDL-based games.
+
+Designed with extensibility in mind, this namespace will evolve to include support for additional asset types such as audio files and various image formats. The goal is to offer a clean, centralized system for asset handling that abstracts away file I/O and decoding complexity, enabling efficient resource usage and simplified game development workflows.
+
+# Classes
+
+## 2. AssetManager
+
+The AssetManager class provides centralized management of game assets such as images and fonts within the retronomicon::lib::asset namespace. Its primary purpose is to handle asset loading efficiently by minimizing redundant disk I/O and memory usage.
+
+Key Responsibilities:
+- **Asset Caching:** Once an asset (e.g., a PNG image or a TrueType font) is loaded from disk, it is stored internally in a dictionary (std::unordered_map) keyed by a user-defined name.
+- **Reusability:** Subsequent requests for the same asset name will return a reference to the already-loaded object from memory instead of reloading it from disk.
+- **Supported Types:**
+    - RawImage – for raster images (currently supporting PNG).
+    - Font – for font resources using TrueType files.
+
+Future Plans:
+- **Sound and Music Support:** AssetManager is planned to support loading and caching of audio assets (e.g., sound effects, background music) in upcoming versions, further unifying asset handling under a single management interface.
