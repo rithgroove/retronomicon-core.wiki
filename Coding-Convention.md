@@ -19,12 +19,15 @@ Too lazy to define it ATM. will update later. But:
      - Utility (depends, but if possible inline) method that begin with is, always defined here
      - operator overload (inline)
      - to_string() specific method we use to debug the code
-     - other methods
+     - main methods (the main methods this class is created for)
+     - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
   - protected:
      - Attributes
      - Utility (if any because utility should be public)
-     - other methods
+     - main methods (the main methods this class is created for)
+     - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
   - private:
      - Attributes
      - Utility (if any because utility should be public)
-     - other methods
+     - main methods (the main methods this class is created for)
+     - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
