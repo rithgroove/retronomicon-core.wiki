@@ -14,8 +14,8 @@ Too lazy to define it ATM. will update later. But:
   - public:
      - Attributes
      - Constructor
-     - Setter (inline) method name should always begin with set. exception is allowed if the setter require more than a single line.
-     - Getter (inline) method name should always begin with get exception is allowed if the getter require more than a single line.
+     - Setter (inline) method name should always begin with set.  
+     - Getter (inline) method name should always begin with get.
      - Utility (depends, but if possible inline) method that begin with is, always defined here
      - operator overload (inline)
      - to_string() specific method we use to debug the code
@@ -34,3 +34,5 @@ Too lazy to define it ATM. will update later. But:
      - main methods (the main methods this class is created for)
      - override methods (for methods that is overriding)
      - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
+
+for inline methods, exception is allowed if the code require more than 1 line.
