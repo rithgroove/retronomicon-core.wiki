@@ -14,11 +14,11 @@ Too lazy to define it ATM. will update later. But:
   - public:
      - Attributes
      - Constructor
-     - Setter
-     - Getter
-     - Utility
+     - Setter (inline)
+     - Getter (inline)
+     - Utility (depends, but if possible inline)
+     - operator overload (inline)
      - to_string() specific method we use to debug the code
-     - operator overload
      - other methods
   - protected:
      - Attributes
