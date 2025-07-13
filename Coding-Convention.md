@@ -14,9 +14,9 @@ Too lazy to define it ATM. will update later. But:
   - public:
      - Attributes
      - Constructor
-     - Setter (inline)
-     - Getter (inline)
-     - Utility (depends, but if possible inline)
+     - Setter (inline) method name should always begin with set
+     - Getter (inline) method name should always begin with get
+     - Utility (depends, but if possible inline) method that begin with is, always defined here
      - operator overload (inline)
      - to_string() specific method we use to debug the code
      - other methods
