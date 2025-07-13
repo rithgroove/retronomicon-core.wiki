@@ -23,16 +23,12 @@ Too lazy to define it ATM. will update later. But:
   - protected:
      - Attributes
      - Constructor
-     - Setter
-     - Getter
-     - Utility
+     - Utility (if any because utility should be public)
      - operator overload
      - other methods
   - private:
      - Attributes
      - Constructor
-     - Setter
-     - Getter
-     - Utility
+     - Utility (if any because utility should be public)
      - operator overload
      - other methods
