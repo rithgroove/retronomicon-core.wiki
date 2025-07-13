@@ -20,14 +20,17 @@ Too lazy to define it ATM. will update later. But:
      - operator overload (inline)
      - to_string() specific method we use to debug the code
      - main methods (the main methods this class is created for)
+     - override methods (for methods that is overriding)
      - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
   - protected:
      - Attributes
      - Utility (if any because utility should be public)
      - main methods (the main methods this class is created for)
+     - override methods (for methods that is overriding)
      - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
   - private:
      - Attributes
      - Utility (if any because utility should be public)
      - main methods (the main methods this class is created for)
+     - override methods (for methods that is overriding)
      - other methods (other helper methods such as to_vec2() which is nice to have, but not neccessary main function)
